@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Edit Student</title>
+</head>
+
+<body>
+
+<h2>Edit Student</h2>
+
+<form method="POST">
+
+Name<br>
+<input type="text" name="name" value="{{student.name}}"><br><br>
+
+Age<br>
+<input type="number" name="age" value="{{student.age}}"><br><br>
+
+Gender<br>
+<input type="text" name="gender" value="{{student.gender}}"><br><br>
+
+Course<br>
+<input type="text" name="course" value="{{student.course}}"><br><br>
+
+Phone<br>
+<input type="text" name="phone" value="{{student.phone}}"><br><br>
+
+Email<br>
+<input type="email" name="email" value="{{student.email}}"><br><br>
+
+Address<br>
+
+<textarea name="address">
+
+{{student.address}}
+
+</textarea>
+
+<br><br>
+
+<input type="submit" value="Update">
+
+</form>
+
+</body>
+</html> 
